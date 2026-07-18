@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Production & Build outputs
+dist/
+**/dist/
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Media uploads
+backend/wwwroot/media/
+**/wwwroot/media/
+
+# Temporary & Environment
+.DS_Store
+*.local
+tmp/
+*.tmp
+~$*
+
+# Binary Documents (slides & reports)
+*.docx
+*.pptx
+*.doc
+*.ppt
