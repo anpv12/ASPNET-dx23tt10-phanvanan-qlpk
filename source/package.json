@@ -1,0 +1,14 @@
+{
+  "name": "sontam-website",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "backend:dev": "ASPNETCORE_ENVIRONMENT=Development dotnet run --project backend/Sontam.Cms.csproj --no-launch-profile --urls http://127.0.0.1:1337",
+    "backend:build": "dotnet build backend/Sontam.Cms.csproj --configuration Release",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "build": "npm run backend:build && npm run frontend:build"
+  }
+}
