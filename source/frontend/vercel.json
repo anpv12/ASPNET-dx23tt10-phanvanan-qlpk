@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/admin", "destination": "/index.html" },
+    { "source": "/admin/:path*", "destination": "/index.html" },
+    { "source": "/p/:path*", "destination": "/index.html" },
+    { "source": "/bai-viet/:path*", "destination": "/index.html" }
+  ]
+}
