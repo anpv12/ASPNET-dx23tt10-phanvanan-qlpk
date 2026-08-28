@@ -1,0 +1,19 @@
+.intro-mark-ground {
+  fill: none;
+  stroke-linecap: round;
+  stroke-width: 2.2;
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  stroke-dasharray: 520;
+  stroke-dashoffset: 520;
+  will-change: opacity, stroke-dashoffset;
+}
+
+.intro-mark-ground--left {
+  stroke: rgba(119, 107, 99, 0.42);
+}
+
+.intro-mark-ground--right {
+  stroke: rgba(130, 88, 42, 0.38);
+}

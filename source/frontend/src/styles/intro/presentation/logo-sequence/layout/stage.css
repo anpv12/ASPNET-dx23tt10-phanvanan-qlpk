@@ -1,0 +1,42 @@
+.cinematic-intro-logo-stage {
+  position: absolute;
+  left: 50%;
+  top: var(--intro-logo-stage-top, 50%);
+  width: min(calc(100vw - 48px), var(--intro-logo-width, 760px));
+  height: min(56vh, var(--intro-logo-stage-height, 520px));
+  transform: translate3d(-50%, -50%, 0);
+  transition:
+    top 980ms cubic-bezier(0.2, 0.84, 0.18, 1),
+    transform 980ms cubic-bezier(0.2, 0.84, 0.18, 1),
+    width 780ms cubic-bezier(0.2, 0.84, 0.18, 1);
+  will-change: top, transform;
+}
+
+.cinematic-intro-logo-stage::before {
+  content: "";
+  position: absolute;
+  inset: 10% 18% 22%;
+  border-radius: 42% 58% 44% 56% / 50% 42% 58% 50%;
+  background:
+    radial-gradient(circle at 52% 35%, rgba(245, 196, 96, 0.14), transparent 50%),
+    radial-gradient(circle at 48% 70%, rgba(166, 124, 72, 0.035), transparent 56%);
+  opacity: 0.08;
+  transition:
+    opacity 640ms ease,
+    transform 980ms cubic-bezier(0.2, 0.84, 0.18, 1);
+}
+
+.cinematic-intro.is-beat-3 .cinematic-intro-logo-stage::before {
+  opacity: 0.16;
+  transform: scale(1.02);
+}
+
+.cinematic-intro.is-logo-lifted .cinematic-intro-logo-stage {
+  top: var(--intro-logo-lift-top, clamp(120px, 18vh, 168px));
+  transform: translate3d(-50%, -50%, 0) scale(var(--intro-logo-lift-scale, 0.62));
+}
+
+.cinematic-intro.is-logo-lifted .cinematic-intro-logo-stage::before {
+  opacity: 0.12;
+  transform: scale(0.92);
+}

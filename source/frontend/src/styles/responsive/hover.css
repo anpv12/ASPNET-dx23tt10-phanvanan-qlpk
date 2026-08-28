@@ -1,0 +1,38 @@
+@media (hover: none) {
+  .service-tile .tile-hover {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .service-tile .tile-content {
+    opacity: 1;
+    padding-bottom: var(--space-12);
+  }
+
+  .tile-stack-a .tile-content,
+  .tile-stack-b .tile-content,
+  .tile-small-a .tile-content,
+  .tile-small-b .tile-content {
+    padding-bottom: var(--space-12);
+  }
+
+  .tile-wide .tile-content {
+    padding-bottom: var(--space-12);
+  }
+
+  .service-tile .tile-content > p {
+    max-height: none;
+    margin: 0;
+    opacity: 1;
+  }
+
+  .service-tile .tile-content span {
+    opacity: 1;
+    transform: none;
+  }
+
+  .service-tile .tile-hover p {
+    display: none;
+  }
+}

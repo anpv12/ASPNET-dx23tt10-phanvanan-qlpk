@@ -1,0 +1,21 @@
+.cinematic-intro-identity p {
+  margin: 0;
+  color: #704f44;
+  font-family: var(--font-ui);
+  font-size: clamp(0.84rem, 0.86vw, 0.94rem);
+  font-weight: 720;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+}
+
+.cinematic-intro-identity h1 {
+  margin: 0;
+  color: #2c211c;
+  font-family: var(--font-display);
+  font-size: clamp(1.96rem, 3.18vw, 3.42rem);
+  font-weight: 740;
+  line-height: 0.98;
+  letter-spacing: 0;
+  text-wrap: balance;
+  text-shadow: 0 10px 22px rgba(71, 50, 35, 0.08);
+}

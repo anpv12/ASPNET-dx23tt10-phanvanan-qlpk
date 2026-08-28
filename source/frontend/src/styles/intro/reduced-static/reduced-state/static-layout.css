@@ -1,0 +1,33 @@
+.cinematic-intro.is-reduced .cinematic-intro-script-line {
+  position: static;
+  display: block;
+  text-align: center;
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+.cinematic-intro.is-reduced .cinematic-intro-logo-sequence {
+  display: grid;
+  align-content: center;
+  gap: 20px;
+}
+
+.cinematic-intro.is-reduced .cinematic-intro-logo-stage {
+  position: relative;
+  left: auto;
+  top: auto;
+  width: min(100%, 440px);
+  height: min(42vh, 320px);
+  margin-inline: auto;
+  transform: none;
+}
+
+.cinematic-intro.is-reduced .cinematic-intro-identity {
+  position: relative;
+  left: auto;
+  top: auto;
+  width: min(calc(100vw - 40px), 420px);
+  margin-inline: auto;
+  transform: none;
+}

@@ -1,0 +1,23 @@
+import { CENTER_MOUNTAIN_PATH } from "./centerMountainPath.js";
+
+export const MOUNTAIN_PATHS = {
+  centerFill: CENTER_MOUNTAIN_PATH,
+  leftFill: "M56 444 302 184c19-20 50-20 69 1l211 259H56Z",
+  leftFacet: "M308 202 104 434h126l94-108 95 118h130L362 205c-15-18-39-19-54-3Z",
+  rightFill: "M692 444 849 244c16-20 47-20 63 0l166 200H692Z",
+  rightFacet: "M854 263 723 432h116l48-62 61 74h118L911 263c-15-18-42-18-57 0Z",
+  heartFill: [
+    "M766 380",
+    "C756 367 736 350 720 333",
+    "C702 314 693 296 693 276",
+    "C693 251 711 233 735 233",
+    "C751 233 762 243 766 259",
+    "C770 243 781 233 797 233",
+    "C821 233 839 251 839 276",
+    "C839 296 830 314 812 333",
+    "C796 350 776 367 766 380",
+    "Z",
+  ].join(" "),
+  groundLeft: "M70 444H578",
+  groundRight: "M694 444h376",
+};

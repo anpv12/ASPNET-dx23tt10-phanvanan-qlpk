@@ -1,0 +1,11 @@
+@media (max-width: 420px) {
+  .cinematic-intro-controls button {
+    min-height: 44px;
+    padding: 10px 14px;
+    font-size: var(--text-support);
+  }
+
+  .cinematic-intro-sound {
+    padding-inline: 14px;
+  }
+}

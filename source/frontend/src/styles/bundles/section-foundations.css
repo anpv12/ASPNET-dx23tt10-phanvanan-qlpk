@@ -1,0 +1,211 @@
+/* stylelint-disable no-duplicate-selectors -- source sections intentionally layer section states */
+
+/* section-foundations/core-values/heading/section.css */
+.core-values-section {
+  padding: var(--space-8) 0 var(--space-10);
+  background: var(--color-bg-cream);
+}
+
+.core-values-heading {
+  text-align: center;
+}
+
+/* section-foundations/core-values/heading/title.css */
+.core-values-heading h2 {
+  font-size: clamp(1.4rem, 2vw, 1.75rem);
+}
+
+/* section-foundations/core-values/heading/divider.css */
+.core-divider {
+  display: inline-grid;
+  grid-template-columns: 40px 6px 40px;
+  gap: 8px;
+  align-items: center;
+  margin-top: 12px;
+  color: var(--tan);
+}
+
+.core-divider span {
+  height: 1px;
+  background: currentColor;
+  opacity: 0.9;
+}
+
+.core-divider i {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-circle);
+  background: currentColor;
+}
+
+/* section-foundations/core-values/row.css */
+.core-values-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.core-values-row article {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border: 1px solid rgba(215, 197, 177, 0.86);
+  border-radius: var(--surface-radius);
+  padding: var(--space-4) var(--space-3);
+  background: var(--color-surface);
+  box-shadow: var(--shadow);
+}
+
+.core-values-row article + article::before {
+  display: none;
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 15%;
+  width: 1px;
+  height: 70%;
+  background: rgba(203, 183, 168, 0.75);
+}
+
+/* section-foundations/core-values/card.css */
+.core-values-row svg {
+  width: 56px;
+  height: 56px;
+  margin-bottom: var(--space-2);
+  border: 1px solid rgba(107, 66, 44, 0.24);
+  border-radius: var(--radius-circle);
+  padding: var(--space-3);
+  background: var(--color-surface);
+  color: var(--color-text-accent);
+  stroke-width: 1.95;
+  box-shadow: 0 10px 24px rgba(91, 58, 41, 0.06);
+}
+
+.core-values-row h3 {
+  margin: 0 0 var(--space-1);
+  color: var(--color-text-accent);
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  font-weight: 700;
+  line-height: var(--leading-title);
+}
+
+.core-values-row p {
+  margin: 0;
+  color: var(--color-text-soft);
+  font-size: var(--text-support);
+  font-weight: 500;
+  line-height: var(--leading-copy);
+}
+
+/* section-foundations/section-surfaces-a.css */
+.concern-section {
+  padding: var(--space-12) 0;
+  background: var(--color-surface);
+}
+
+.concern-section .section-heading.center {
+  max-width: 720px;
+  margin-inline: 0 auto;
+  text-align: left;
+}
+
+.concern-section .section-heading.center p {
+  max-width: 720px;
+  margin-inline: 0;
+}
+
+.articles-section {
+  background: var(--color-bg-cream);
+}
+
+.faq-section {
+  background: var(--color-surface);
+}
+
+.services-section {
+  background: var(--color-surface);
+}
+
+.team-section {
+  background: var(--color-bg-cream);
+}
+
+/* section-foundations/partners-shell/section.css */
+.partners-section {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-surface-page);
+  padding: var(--space-6) 0 0;
+  border: 0;
+  outline: 0;
+}
+
+.partners-upper-content {
+  position: relative;
+  z-index: 2;
+  background: transparent;
+  padding-bottom: var(--space-3);
+}
+
+/* section-foundations/partners-shell/curved-zone.css */
+.partners-curved-zone {
+  position: relative;
+  width: 100%;
+  min-height: 0;
+  background: transparent;
+  z-index: 2;
+  border: 0;
+  outline: 0;
+}
+
+.partners-lower-content {
+  position: relative;
+  z-index: 6;
+  padding-top: var(--space-3);
+  padding-bottom: var(--space-6);
+  background: transparent;
+}
+
+/* section-foundations/partners-shell/background-svg.css */
+.partners-bg-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.partners-bg-svg svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  color: transparent;
+  stroke: none;
+}
+
+.partners-bg-svg path {
+  stroke: none;
+}
+
+/* section-foundations/section-surfaces-b.css */
+.space-section {
+  background: var(--color-bg-soft);
+}
+
+.process-section {
+  background: var(--color-surface);
+  padding-bottom: var(--space-6);
+}
+
+.team-section {
+  padding-top: var(--space-6);
+}
+
+.why-section {
+  background: var(--color-bg-cream);
+}

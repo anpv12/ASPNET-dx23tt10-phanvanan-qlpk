@@ -1,0 +1,35 @@
+.clinic-dots {
+  position: absolute;
+  right: 34px;
+  bottom: 36px;
+  z-index: 3;
+  display: flex;
+  gap: 0;
+}
+
+.clinic-dots button {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: var(--radius-circle);
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.clinic-dots button::before {
+  width: 9px;
+  height: 9px;
+  border-radius: var(--radius-circle);
+  background: rgba(255, 255, 255, 0.72);
+  content: "";
+}
+
+.clinic-dots button.is-active::before {
+  width: 24px;
+  border-radius: var(--radius-pill);
+  background: var(--cta);
+}

@@ -1,0 +1,20 @@
+@media (max-width: 760px) {
+  .cinematic-intro {
+    --intro-logo-stage-top: 48%;
+    --intro-logo-lift-top: clamp(190px, 26vh, 226px);
+    --intro-logo-lift-scale: 0.54;
+    --intro-logo-width: min(90vw, 420px);
+    --intro-identity-top: clamp(354px, 54vh, 456px);
+    --intro-identity-lift-top: clamp(296px, 35vh, 322px);
+    --intro-script-left-top: 80%;
+    --intro-script-right-top: 80%;
+    --intro-script-center-top: 82%;
+    --intro-script-center-left: 50%;
+    --intro-script-left-offset: 16%;
+    --intro-script-right-offset: 16%;
+  }
+
+  .cinematic-intro-logo-stage {
+    height: min(50vh, 420px);
+  }
+}

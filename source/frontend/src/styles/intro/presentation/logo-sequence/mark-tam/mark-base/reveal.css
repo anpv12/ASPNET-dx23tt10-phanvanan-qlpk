@@ -1,0 +1,20 @@
+.intro-mark-reveal {
+  fill: #fff;
+  transform-box: fill-box;
+  will-change: transform;
+}
+
+.intro-mark-reveal--left {
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.intro-mark-reveal--center {
+  transform: scaleY(0);
+  transform-origin: center bottom;
+}
+
+.intro-mark-reveal--right {
+  transform: scaleX(0);
+  transform-origin: right center;
+}

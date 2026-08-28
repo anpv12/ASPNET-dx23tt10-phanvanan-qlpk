@@ -1,0 +1,240 @@
+/* stylelint-disable no-duplicate-selectors -- source sections intentionally layer footer states */
+
+/* content-contact/footer-reveal/footer-shell.css */
+.site-footer {
+  padding: var(--space-7) 0 var(--space-10);
+  background: var(--color-brand-primary);
+  color: var(--color-surface-cream);
+}
+
+.site-footer h3 {
+  margin: 0 0 var(--space-3);
+  color: var(--color-surface-cream);
+  font-size: var(--text-ui-sm);
+}
+
+.site-footer p {
+  margin: 0 0 var(--space-2);
+  color: rgba(255, 250, 243, 0.9);
+}
+
+.site-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--color-surface-cream);
+}
+
+.footer-grid > div > a {
+  display: flex;
+  width: fit-content;
+}
+
+.footer-layout {
+  display: grid;
+  grid-template-columns: 292px minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr 1.25fr 0.7fr;
+  gap: var(--space-5);
+}
+
+.footer-legal {
+  max-width: 100%;
+}
+
+.footer-license-preview {
+  min-height: 180px;
+  padding-right: var(--space-7);
+  border-right: 1px solid rgba(255, 250, 243, 0.16);
+}
+
+.footer-license-image {
+  display: block;
+  width: 260px;
+  height: 180px;
+  margin: 0;
+  border: 1px solid rgba(255, 250, 243, 0.34);
+  border-radius: 12px;
+  padding: 6px;
+  background: rgba(255, 250, 243, 0.92);
+  box-shadow: 0 18px 38px rgba(25, 13, 8, 0.2);
+  cursor: zoom-in;
+  transition:
+    transform var(--duration-base) var(--ease-standard),
+    box-shadow var(--duration-base) var(--ease-standard);
+}
+
+.footer-license-image:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 44px rgba(25, 13, 8, 0.28);
+}
+
+.footer-license-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 7px;
+  object-fit: contain;
+}
+
+@media (min-width: 881px) {
+  .site-footer > .shell {
+    width: min(100% - 64px, 1560px);
+  }
+
+  .footer-legal {
+    max-width: 360px;
+  }
+
+  .footer-license-preview {
+    padding-right: var(--space-6);
+  }
+
+  .site-footer h3 {
+    font-size: var(--text-ui-sm);
+  }
+}
+
+@media (min-width: 1440px) {
+  .site-footer > .shell.footer-layout {
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+    grid-template-columns: 276px max-content;
+    gap: var(--space-6);
+  }
+
+  .footer-grid {
+    width: fit-content;
+    max-width: 100%;
+    grid-template-columns: 240px 150px 292px 136px;
+    gap: var(--space-6);
+  }
+
+  .footer-license-image {
+    width: 248px;
+    height: auto;
+    aspect-ratio: 248 / 172;
+    box-shadow: 0 12px 28px rgba(25, 13, 8, 0.16);
+  }
+
+  .footer-license-image:hover {
+    box-shadow: 0 16px 34px rgba(25, 13, 8, 0.22);
+  }
+}
+
+/* content-contact/footer-reveal/footer-legal.css */
+.footer-legal {
+  display: grid;
+  align-content: start;
+  gap: var(--space-3);
+}
+
+.footer-legal h3 {
+  margin: 0;
+}
+
+.footer-legal-item {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.footer-legal-item > span {
+  color: rgba(255, 250, 243, 0.86);
+  font-size: var(--text-support);
+}
+
+.footer-legal-item strong {
+  color: var(--color-surface-cream);
+  font-size: var(--text-body);
+  line-height: var(--leading-title);
+}
+
+.footer-legal-item p {
+  margin: 0;
+  color: rgba(255, 250, 243, 0.9);
+  font-size: var(--text-support);
+  line-height: var(--leading-copy);
+}
+
+@media (max-width: 640px) {
+  .footer-legal {
+    max-width: 360px;
+  }
+}
+
+/* content-contact/footer-reveal/color-overrides/headings.css */
+.section-heading h2,
+.services-intro h2,
+.why-copy h2,
+.process-line h3,
+.experts h3,
+.faq-heading h2,
+.faq-item h3,
+.partner-content h3 {
+  color: var(--color-text-strong);
+}
+
+main .section-heading p,
+main .why-intro,
+main .why-list p,
+main .process-line p,
+main .experts p,
+main .faq-heading p,
+main .faq-answer p,
+main .partner-content p,
+main .concern-detail > p,
+main .detail-block p,
+main .concern-tab small,
+main .services-intro > p {
+  color: var(--color-text-strong);
+}
+
+/* content-contact/footer-reveal/color-overrides/accent.css */
+.core-values-row h3 {
+  color: var(--color-text-accent);
+}
+
+/* content-contact/footer-reveal/color-overrides/inverse.css */
+.tile-content h3,
+.tile-hover h3,
+.site-footer h3 {
+  color: var(--color-surface-cream);
+}
+
+/* content-contact/footer-reveal/reveal-motion.css */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 900ms var(--ease-out),
+    transform 900ms var(--ease-out);
+  will-change: transform, opacity;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered entrance animations for children of revealed containers */
+.experts.reveal > article,
+.process-line.reveal > article {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 800ms var(--ease-out),
+    transform 800ms var(--ease-out);
+  will-change: transform, opacity;
+}
+
+.experts.reveal.is-visible > article,
+.process-line.reveal.is-visible > article {
+  opacity: 1;
+  transform: translateY(0);
+}

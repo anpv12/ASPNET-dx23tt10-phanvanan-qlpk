@@ -1,0 +1,15 @@
+.cinematic-intro-letter {
+  display: inline-block;
+  opacity: 0;
+  transform: translate3d(0, 14px, 0) scale(0.94);
+}
+
+.cinematic-intro.is-beat-1 .cinematic-intro-script-line--left .cinematic-intro-letter,
+.cinematic-intro.is-beat-2 .cinematic-intro-script-line--right .cinematic-intro-letter,
+.cinematic-intro.is-beat-3 .cinematic-intro-script-line--center .cinematic-intro-letter {
+  animation: introLetterRise 760ms cubic-bezier(0.2, 0.86, 0.18, 1) calc(var(--letter-index) * 64ms + 140ms) both;
+}
+
+.cinematic-intro-letter:nth-child(4n) {
+  transform-origin: 50% 100%;
+}

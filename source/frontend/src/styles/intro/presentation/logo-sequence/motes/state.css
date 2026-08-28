@@ -1,0 +1,17 @@
+.cinematic-intro.is-beat-1 .cinematic-intro-logo-motes,
+.cinematic-intro.is-beat-2 .cinematic-intro-logo-motes,
+.cinematic-intro.is-beat-3 .cinematic-intro-logo-motes {
+  opacity: 1;
+}
+
+.cinematic-intro.is-beat-1 .intro-logo-mote,
+.cinematic-intro.is-beat-2 .intro-logo-mote,
+.cinematic-intro.is-beat-3 .intro-logo-mote {
+  animation: introLogoMoteDrift var(--mote-duration) cubic-bezier(0.18, 0.72, 0.22, 1) var(--mote-delay) both;
+}
+
+.cinematic-intro.is-logo-lifted .cinematic-intro-logo-motes,
+.cinematic-intro.is-final-ready .cinematic-intro-logo-motes,
+.cinematic-intro.is-leaving .cinematic-intro-logo-motes {
+  opacity: 0;
+}

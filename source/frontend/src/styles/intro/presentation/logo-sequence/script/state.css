@@ -1,0 +1,23 @@
+.cinematic-intro.is-beat-1 .cinematic-intro-script-line--left,
+.cinematic-intro.is-beat-2 .cinematic-intro-script-line--left,
+.cinematic-intro.is-beat-3 .cinematic-intro-script-line--left,
+.cinematic-intro.is-beat-2 .cinematic-intro-script-line--right,
+.cinematic-intro.is-beat-3 .cinematic-intro-script-line--right,
+.cinematic-intro.is-beat-3 .cinematic-intro-script-line--center {
+  opacity: 1;
+  transform: translate3d(-50%, 0, 0);
+}
+
+.cinematic-intro.is-beat-2 .cinematic-intro-script-line--right,
+.cinematic-intro.is-beat-3 .cinematic-intro-script-line--right {
+  transform: translate3d(50%, 0, 0);
+}
+
+.cinematic-intro.is-logo-lifted .cinematic-intro-script-line {
+  opacity: 0;
+  transform: translate3d(-50%, -12px, 0) scale(0.98);
+}
+
+.cinematic-intro.is-logo-lifted .cinematic-intro-script-line--right {
+  transform: translate3d(50%, -12px, 0) scale(0.98);
+}

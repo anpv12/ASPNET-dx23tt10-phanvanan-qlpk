@@ -1,0 +1,24 @@
+@media (prefers-reduced-motion: reduce) {
+  .intro-mark-piece,
+  .intro-mark-reveal,
+  .intro-mark-facet,
+  .intro-mark-ground,
+  .intro-mark-heart,
+  .cinematic-intro-letter {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+
+  .intro-mark-piece {
+    transform: none;
+  }
+
+  .intro-mark-reveal {
+    transform: none;
+  }
+
+  .intro-mark-ground {
+    stroke-dashoffset: 0;
+  }
+}

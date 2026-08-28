@@ -1,0 +1,26 @@
+@keyframes introTamFieldWide {
+  0% {
+    opacity: 0;
+    transform: scale(0.72);
+  }
+
+  28% {
+    opacity: 0.22;
+    transform: scale(1);
+  }
+
+  48% {
+    opacity: 0.1;
+    transform: scale(0.94);
+  }
+
+  64% {
+    opacity: 0.2;
+    transform: scale(1.04);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.14);
+  }
+}

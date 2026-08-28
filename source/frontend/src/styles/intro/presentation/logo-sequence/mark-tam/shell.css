@@ -1,0 +1,10 @@
+.cinematic-intro-mark,
+.cinematic-intro-tam-presence {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(100%, var(--intro-logo-width, clamp(340px, 52vw, 640px)));
+  height: auto;
+  overflow: visible;
+  transform: translate3d(-50%, -54%, 0);
+}

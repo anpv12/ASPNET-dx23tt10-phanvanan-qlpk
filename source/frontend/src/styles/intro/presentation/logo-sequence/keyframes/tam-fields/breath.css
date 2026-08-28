@@ -1,0 +1,31 @@
+@keyframes introTamFieldBreath {
+  0% {
+    opacity: 0;
+    transform: scale(0.54);
+  }
+
+  20% {
+    opacity: 0.56;
+    transform: scale(1.04);
+  }
+
+  40% {
+    opacity: 0.2;
+    transform: scale(0.86);
+  }
+
+  58% {
+    opacity: 0.46;
+    transform: scale(1.08);
+  }
+
+  72% {
+    opacity: 0.18;
+    transform: scale(0.94);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.18);
+  }
+}

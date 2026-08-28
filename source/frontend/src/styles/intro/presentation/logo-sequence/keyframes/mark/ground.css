@@ -1,0 +1,11 @@
+@keyframes introGroundSettle {
+  0% {
+    opacity: 0;
+    stroke-dashoffset: 520;
+  }
+
+  100% {
+    opacity: 0.72;
+    stroke-dashoffset: 0;
+  }
+}

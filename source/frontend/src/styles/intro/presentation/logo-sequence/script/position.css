@@ -1,0 +1,19 @@
+.cinematic-intro-script-line--left {
+  left: var(--intro-script-left-offset, 6%);
+  top: var(--intro-script-left-top, 58%);
+  transform: translate3d(-50%, 12px, 0);
+}
+
+.cinematic-intro-script-line--right {
+  right: var(--intro-script-right-offset, 8%);
+  top: var(--intro-script-right-top, 55%);
+  transform: translate3d(50%, 12px, 0);
+}
+
+.cinematic-intro-script-line--center {
+  left: var(--intro-script-center-left, 54%);
+  top: var(--intro-script-center-top, 84%);
+  color: #6f4a3c;
+  font-size: clamp(1.08rem, 1.48vw, 1.46rem);
+  transform: translate3d(-50%, 12px, 0);
+}

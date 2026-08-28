@@ -1,0 +1,40 @@
+.intro-mark-piece--left .intro-mark-fill {
+  fill: url(#introMarkStoneLeft);
+}
+
+.intro-mark-piece--middle .intro-mark-fill {
+  fill: url(#introMarkStoneLeft);
+}
+
+.intro-mark-piece--right .intro-mark-fill {
+  fill: url(#introMarkEarth);
+}
+
+.intro-mark-heart {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scale(0.92);
+  will-change: opacity, transform;
+}
+
+.intro-mark-heart-path {
+  fill: url(#introMarkTamHeart);
+  filter: drop-shadow(0 12px 18px rgba(199, 70, 62, 0.16));
+}
+
+.intro-mark-fill {
+  stroke: none !important;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.intro-mark-facet {
+  fill: url(#introMarkFacetLight);
+  display: none;
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: translate3d(0, 8px, 0);
+  will-change: opacity, transform;
+}

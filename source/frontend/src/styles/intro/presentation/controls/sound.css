@@ -1,0 +1,23 @@
+.cinematic-intro-sound {
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.82);
+  color: #225331;
+  border-color: rgba(30, 112, 58, 0.22);
+  backdrop-filter: blur(10px);
+}
+
+.cinematic-intro-sound.is-off {
+  color: #58483f;
+  border-color: rgba(74, 51, 40, 0.16);
+}
+
+.cinematic-intro-sound.is-on {
+  background: rgba(250, 255, 247, 0.9);
+  color: #1e733b;
+}
+
+.cinematic-intro-sound svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 2;
+}

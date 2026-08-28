@@ -1,0 +1,11 @@
+@media (prefers-reduced-motion: reduce) {
+  .cinematic-intro-logo-sequence,
+  .cinematic-intro-identity {
+    opacity: 1;
+  }
+
+  .cinematic-intro-logo-stage {
+    top: 32%;
+    transform: translate3d(-50%, -50%, 0) scale(0.8);
+  }
+}

@@ -1,0 +1,75 @@
+.license-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 130;
+  display: grid;
+  place-items: center;
+  padding: var(--space-5);
+  background: rgba(53, 40, 33, 0.74);
+  backdrop-filter: blur(12px);
+}
+
+.license-card {
+  position: relative;
+  width: min(100%, 1120px);
+  max-height: min(820px, calc(100dvh - var(--space-10)));
+  overflow: auto;
+  border: 1px solid rgba(215, 197, 177, 0.58);
+  border-radius: 24px;
+  padding: var(--space-6);
+  background: var(--color-surface);
+  box-shadow: 0 24px 70px rgba(25, 13, 8, 0.28);
+}
+
+.license-close {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+  z-index: 1;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(107, 66, 44, 0.16);
+  border-radius: var(--radius-circle);
+  background: rgba(255, 250, 243, 0.94);
+  color: var(--brown);
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.license-close:hover {
+  background: var(--cta-soft);
+}
+
+.license-dialog-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.license-dialog-image {
+  display: block;
+  width: 100%;
+  max-height: calc(100dvh - 140px);
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+@media (max-width: 640px) {
+  .license-overlay {
+    padding: var(--space-3);
+  }
+
+  .license-card {
+    border-radius: 20px;
+    padding: var(--space-3);
+  }
+
+  .license-close {
+    top: var(--space-2);
+    right: var(--space-2);
+  }
+}

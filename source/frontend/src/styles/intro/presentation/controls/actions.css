@@ -1,0 +1,5 @@
+.cinematic-intro-ghost {
+  background: rgba(255, 255, 255, 0.78);
+  color: #44352d;
+  backdrop-filter: blur(10px);
+}

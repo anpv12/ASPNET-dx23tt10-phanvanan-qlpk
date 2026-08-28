@@ -1,0 +1,454 @@
+/* clinical-services/services/intro/section-heading.css */
+.team-section .section-heading.center,
+.space-section .section-heading.center {
+  max-width: 880px;
+  margin-inline: 0;
+  text-align: left;
+}
+
+.team-section .section-heading p,
+.space-section .section-heading p {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* clinical-services/services/intro/editorial-shell.css */
+.services-editorial {
+  display: block;
+  border: 1px solid rgba(215, 197, 177, 0.88);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  background: linear-gradient(145deg, #faf6ef 0%, #f0e5d8 100%);
+  box-shadow: var(--soft-shadow);
+}
+
+/* clinical-services/services/intro/intro-layout.css */
+.services-intro {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3);
+  align-items: end;
+  min-height: auto;
+  max-width: none;
+  margin-bottom: var(--space-5);
+  border-radius: 26px;
+  padding: 0;
+}
+
+@media (min-width: 881px) {
+  .services-intro {
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: var(--space-6);
+  }
+}
+
+/* clinical-services/services/intro/intro-copy.css */
+.services-intro h2 {
+  grid-column: 1;
+  max-width: 920px;
+  color: var(--color-text-strong);
+  font-size: clamp(1.55rem, 6.4vw, 1.9rem);
+  line-height: var(--leading-tight);
+}
+
+.services-intro > p {
+  grid-column: 1;
+  max-width: 680px;
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-body);
+  line-height: 1.62;
+}
+
+@media (min-width: 881px) {
+  .services-intro h2 {
+    font-size: clamp(2.15rem, 3vw, 2.5rem);
+  }
+
+  .services-intro > p {
+    margin: 14px 0 18px;
+  }
+}
+
+/* clinical-services/services/tile-frame/bento.css */
+.service-bento {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-auto-rows: auto;
+  gap: var(--space-3);
+  min-height: 0;
+}
+
+@media (min-width: 641px) {
+  .service-bento {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-rows: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    aspect-ratio: 1.62;
+  }
+}
+
+@media (min-width: 1120px) {
+  .service-bento {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+    aspect-ratio: 2.08;
+  }
+}
+
+/* clinical-services/services/tile-frame/tile-base.css */
+.service-tile {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--surface-radius);
+  background: #efe6da;
+  border: 0;
+  box-shadow: var(--soft-shadow);
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.service-tile::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: var(--img);
+  background-size: cover;
+  background-position: center;
+  filter: saturate(1) contrast(1.04) brightness(0.94);
+  transition:
+    transform var(--duration-medium) var(--ease-standard),
+    filter var(--duration-medium) var(--ease-standard);
+}
+
+.service-tile::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to top,
+    rgba(45, 35, 30, 0.66) 0%,
+    rgba(107, 66, 44, 0.22) 42%,
+    rgba(245, 237, 227, 0.12) 78%,
+    rgba(255, 250, 243, 0.04) 100%
+  );
+  opacity: 1;
+  transition:
+    background 220ms ease,
+    opacity 220ms ease;
+}
+
+/* clinical-services/services/tile-frame/tile-states.css */
+.service-tile:hover,
+.service-tile.is-open {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 54px rgba(74, 51, 40, 0.2);
+}
+
+.service-tile:hover::before,
+.service-tile.is-open::before {
+  transform: scale(1.03);
+  filter: saturate(1.04) contrast(1.06) brightness(0.9);
+}
+
+.service-tile:hover::after,
+.service-tile.is-open::after {
+  opacity: 1;
+  background: linear-gradient(
+    to top,
+    rgba(45, 35, 30, 0.72) 0%,
+    rgba(107, 66, 44, 0.3) 42%,
+    rgba(107, 66, 44, 0.1) 76%,
+    rgba(255, 250, 243, 0.06) 100%
+  );
+}
+
+/* clinical-services/services/tile-layout.css */
+.tile-large {
+  grid-column: auto;
+  grid-row: auto;
+}
+
+.tile-wide {
+  display: block;
+  grid-column: auto;
+  grid-row: auto;
+}
+
+.tile-stack-a {
+  grid-column: auto;
+  grid-row: auto;
+}
+
+.tile-stack-b {
+  grid-column: auto;
+  grid-row: auto;
+}
+
+.tile-small-a {
+  grid-column: auto;
+  grid-row: auto;
+}
+
+.tile-small-b {
+  grid-column: auto;
+  grid-row: auto;
+}
+
+/* Nội dung trong CMS có thể có nhiều hơn sáu dịch vụ. Các mục thêm vẫn tự
+ * chảy theo lưới, thay vì yêu cầu người biên tập chọn một vị trí kỹ thuật. */
+.tile-extra {
+  grid-column: auto;
+  grid-row: auto;
+}
+
+@media (min-width: 641px) {
+  .tile-large {
+    grid-column: 1 / 4;
+    grid-row: 1 / 3;
+  }
+
+  .tile-stack-a {
+    grid-column: 4 / 7;
+    grid-row: 1 / 2;
+  }
+
+  .tile-stack-b {
+    grid-column: 4 / 7;
+    grid-row: 2 / 3;
+  }
+
+  .tile-small-a {
+    grid-column: 1 / 4;
+    grid-row: 3 / 4;
+  }
+
+  .tile-small-b {
+    grid-column: 4 / 7;
+    grid-row: 3 / 4;
+  }
+
+  .tile-wide {
+    grid-column: 1 / 7;
+    grid-row: 4 / 5;
+  }
+
+  .tile-extra {
+    grid-column: span 3;
+  }
+}
+
+@media (min-width: 1120px) {
+  .tile-large {
+    grid-column: 1 / 6;
+    grid-row: 1 / 3;
+  }
+
+  .tile-wide {
+    grid-column: 1 / 13;
+    grid-row: 3 / 4;
+  }
+
+  .tile-stack-a {
+    grid-column: 6 / 9;
+    grid-row: 1 / 2;
+  }
+
+  .tile-stack-b {
+    grid-column: 9 / 13;
+    grid-row: 1 / 2;
+  }
+
+  .tile-small-a {
+    grid-column: 6 / 9;
+    grid-row: 2 / 3;
+  }
+
+  .tile-small-b {
+    grid-column: 9 / 13;
+    grid-row: 2 / 3;
+  }
+
+  .tile-extra {
+    grid-column: span 6;
+  }
+}
+
+/* clinical-services/services/tile-content/base.css */
+.tile-content,
+.tile-hover {
+  position: absolute;
+  z-index: 2;
+  padding: var(--surface-pad);
+  text-align: left;
+}
+
+.tile-content {
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  transition:
+    padding-bottom 220ms ease,
+    opacity 220ms ease;
+}
+
+.tile-content h3,
+.tile-hover h3 {
+  margin: 0 0 7px;
+  color: var(--color-surface-cream);
+  font-size: clamp(1.18rem, 1.7vw, 1.48rem);
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.tile-content p {
+  max-height: none;
+  margin: 0;
+  color: rgba(255, 250, 243, 0.88);
+  font-size: var(--text-control);
+  line-height: 1.45;
+  overflow: visible;
+  transition:
+    opacity var(--duration-base) var(--ease-standard),
+    max-height var(--duration-base) var(--ease-standard),
+    margin var(--duration-base) var(--ease-standard);
+}
+
+.tile-large .tile-content p {
+  display: block;
+  max-width: 420px;
+}
+
+.tile-wide .tile-content p {
+  display: block;
+  max-width: 520px;
+}
+
+/* clinical-services/services/tile-content/hover.css */
+.tile-hover {
+  inset: auto 0 0;
+  padding: 0 var(--surface-pad) var(--surface-pad);
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+  transition:
+    opacity 220ms ease,
+    transform 220ms ease;
+}
+
+.service-tile:hover .tile-hover,
+.service-tile.is-open .tile-hover {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.service-tile:hover .tile-content,
+.service-tile.is-open .tile-content {
+  opacity: 1;
+  padding-bottom: var(--space-12);
+}
+
+.service-tile:hover .tile-content > p,
+.service-tile.is-open .tile-content > p {
+  max-height: 0;
+  margin: 0;
+  opacity: 0;
+}
+
+.tile-hover h3 {
+  display: none;
+}
+
+.tile-hover p {
+  max-width: 560px;
+  margin: 0;
+  color: rgba(255, 250, 243, 0.9);
+  font-size: var(--text-support);
+  line-height: 1.42;
+}
+
+/* clinical-services/services/tile-variants/compact-content/title.css */
+.tile-stack-a .tile-content h3,
+.tile-stack-b .tile-content h3,
+.tile-small-a .tile-content h3,
+.tile-small-b .tile-content h3 {
+  font-size: clamp(1rem, 1.18vw, 1.14rem);
+  line-height: 1.23;
+}
+
+/* clinical-services/services/tile-variants/compact-content/content.css */
+.tile-stack-a .tile-content,
+.tile-stack-b .tile-content {
+  padding: var(--surface-pad);
+}
+
+.tile-stack-a .tile-content p,
+.tile-stack-b .tile-content p,
+.tile-small-a .tile-content p,
+.tile-small-b .tile-content p {
+  font-size: var(--text-sm);
+  line-height: 1.4;
+}
+
+/* clinical-services/services/tile-variants/compact-content/hover.css */
+.tile-stack-a .tile-hover,
+.tile-stack-b .tile-hover {
+  padding: 0 20px 16px;
+}
+
+.tile-stack-a:hover .tile-content,
+.tile-stack-b:hover .tile-content,
+.tile-stack-a.is-open .tile-content,
+.tile-stack-b.is-open .tile-content {
+  padding-bottom: 118px;
+}
+
+.tile-stack-a .tile-hover p,
+.tile-stack-b .tile-hover p,
+.tile-small-a .tile-hover p,
+.tile-small-b .tile-hover p {
+  margin-bottom: 8px;
+  font-size: 0.8rem;
+  line-height: 1.36;
+}
+
+.tile-small-a:hover .tile-content,
+.tile-small-b:hover .tile-content,
+.tile-small-a.is-open .tile-content,
+.tile-small-b.is-open .tile-content {
+  padding-bottom: 118px;
+}
+
+/* clinical-services/services/tile-variants/wide-content.css */
+.tile-wide:hover .tile-content,
+.tile-wide.is-open .tile-content {
+  padding-bottom: var(--space-12);
+}
+
+.tile-wide .tile-content h3,
+.tile-wide .tile-hover h3 {
+  font-size: clamp(1.14rem, 1.55vw, 1.36rem);
+}
+
+/* clinical-services/services/tile-variants/badge.css */
+.service-tile span {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(255, 250, 243, 0.9);
+  color: var(--brown);
+  transition:
+    opacity var(--duration-base) var(--ease-standard),
+    transform var(--duration-base) var(--ease-standard);
+}
+
+.service-tile:hover .tile-content span,
+.service-tile.is-open .tile-content span {
+  opacity: 0;
+  transform: translateY(-4px);
+}

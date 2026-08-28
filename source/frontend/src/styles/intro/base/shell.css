@@ -1,0 +1,38 @@
+/* Cinematic intro: logo-led story, not a slide deck. */
+.cinematic-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 24%, rgba(255, 224, 164, 0.18), transparent 29%),
+    radial-gradient(circle at 16% 16%, rgba(255, 255, 255, 0.92), transparent 24%),
+    linear-gradient(145deg, #fffefc 0%, #fffaf7 62%, #faf6ee 100%);
+  color: #30251f;
+  isolation: isolate;
+  transition:
+    opacity 640ms ease,
+    filter 640ms ease,
+    visibility 640ms ease;
+  will-change: opacity, filter;
+
+  --intro-logo-stage-top: 50%;
+  --intro-logo-stage-height: 520px;
+  --intro-logo-width: 760px;
+  --intro-logo-lift-top: clamp(204px, 30vh, 294px);
+  --intro-logo-lift-scale: 0.5;
+  --intro-identity-top: clamp(376px, 52vh, 484px);
+  --intro-identity-lift-top: clamp(336px, 41vh, 414px);
+  --intro-script-left-top: 84%;
+  --intro-script-right-top: 84%;
+  --intro-script-center-top: 84%;
+  --intro-script-center-left: 54%;
+  --intro-script-left-offset: 15%;
+  --intro-script-right-offset: 15%;
+}
+
+.cinematic-intro.is-leaving {
+  opacity: 0;
+  visibility: hidden;
+  filter: saturate(0.94) blur(12px);
+}

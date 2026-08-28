@@ -1,0 +1,7 @@
+.intro-mark-piece {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  opacity: 0;
+  transform: translate3d(0, 22px, 0) scale(0.985);
+  will-change: opacity, transform;
+}

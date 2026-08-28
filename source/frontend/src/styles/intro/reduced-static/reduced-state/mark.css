@@ -1,0 +1,18 @@
+.cinematic-intro.is-reduced .intro-mark-piece,
+.cinematic-intro.is-reduced .intro-mark-reveal,
+.cinematic-intro.is-reduced .intro-mark-facet,
+.cinematic-intro.is-reduced .intro-mark-ground,
+.cinematic-intro.is-reduced .intro-mark-heart,
+.cinematic-intro.is-reduced .cinematic-intro-letter {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+.cinematic-intro.is-reduced .intro-mark-reveal {
+  transform: none;
+}
+
+.cinematic-intro.is-reduced .intro-mark-ground {
+  stroke-dashoffset: 0;
+}

@@ -1,0 +1,43 @@
+.cinematic-intro.is-beat-1 .intro-mark-piece--left {
+  animation: introMarkSettle 1120ms cubic-bezier(0.2, 0.86, 0.18, 1) 80ms both;
+}
+
+.cinematic-intro.is-beat-1 .intro-mark-reveal--left {
+  animation: introMarkRevealX 1060ms cubic-bezier(0.18, 0.82, 0.16, 1) 40ms both;
+}
+
+.cinematic-intro.is-beat-1 .intro-mark-facet--left {
+  animation: introMarkFacet 760ms ease-out 540ms both;
+}
+
+.cinematic-intro.is-beat-2 .intro-mark-piece--right {
+  animation: introMarkSettle 1120ms cubic-bezier(0.2, 0.86, 0.18, 1) 80ms both;
+}
+
+.cinematic-intro.is-beat-2 .intro-mark-reveal--right {
+  animation: introMarkRevealX 1060ms cubic-bezier(0.18, 0.82, 0.16, 1) 40ms both;
+}
+
+.cinematic-intro.is-beat-2 .intro-mark-facet--right {
+  animation: introMarkFacet 760ms ease-out 540ms both;
+}
+
+.cinematic-intro.is-beat-3 .intro-mark-piece--middle {
+  animation: introMarkMiddleRise 2600ms cubic-bezier(0.34, 0, 0.18, 1) 40ms both;
+}
+
+.cinematic-intro.is-beat-3 .intro-mark-reveal--center {
+  animation: introMarkRevealY 2580ms cubic-bezier(0.34, 0, 0.18, 1) 0ms both;
+}
+
+.cinematic-intro.is-beat-3 .intro-mark-piece--right {
+  animation: introMarkRightOpenGap 1600ms cubic-bezier(0.18, 0.84, 0.18, 1) 180ms both;
+}
+
+.cinematic-intro.is-beat-3 .intro-mark-facet--middle {
+  animation: introMarkFacet 980ms ease-out 760ms both;
+}
+
+.cinematic-intro.is-beat-3 .intro-mark-heart {
+  animation: introMarkHeartSetInPlace 980ms cubic-bezier(0.2, 0.84, 0.18, 1) 2860ms both;
+}

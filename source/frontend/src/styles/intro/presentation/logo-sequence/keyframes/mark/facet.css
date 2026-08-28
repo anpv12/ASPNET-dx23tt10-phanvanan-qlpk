@@ -1,0 +1,11 @@
+@keyframes introMarkFacet {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+
+  100% {
+    opacity: 0.36;
+    transform: translate3d(0, 0, 0);
+  }
+}

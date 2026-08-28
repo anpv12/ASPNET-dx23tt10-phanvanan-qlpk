@@ -1,0 +1,20 @@
+.intro-logo-mote {
+  position: absolute;
+  left: var(--mote-left);
+  top: var(--mote-top);
+  width: calc(var(--mote-size) * 1.32);
+  height: calc(var(--mote-size) * 1.32);
+  border-radius: 999px;
+  opacity: 0;
+  background: radial-gradient(
+    circle,
+    rgba(255, 253, 236, 1) 0 22%,
+    rgba(255, 196, 104, 0.94) 46%,
+    rgba(255, 196, 104, 0) 76%
+  );
+  box-shadow:
+    0 0 12px rgba(255, 181, 92, 0.48),
+    0 0 24px rgba(241, 113, 76, 0.16);
+  transform: translate3d(0, 0, 0) scale(0.52);
+  will-change: opacity, transform;
+}

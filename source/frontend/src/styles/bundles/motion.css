@@ -1,0 +1,68 @@
+/* motion/section-delays.css */
+
+/* Delays for experts cards */
+.experts.reveal.is-visible > article:nth-child(1) {
+  transition-delay: 100ms;
+}
+.experts.reveal.is-visible > article:nth-child(2) {
+  transition-delay: 200ms;
+}
+.experts.reveal.is-visible > article:nth-child(3) {
+  transition-delay: 300ms;
+}
+
+/* Delays for process-line cards */
+.process-line.reveal.is-visible > article:nth-child(1) {
+  transition-delay: 100ms;
+}
+.process-line.reveal.is-visible > article:nth-child(2) {
+  transition-delay: 200ms;
+}
+.process-line.reveal.is-visible > article:nth-child(3) {
+  transition-delay: 300ms;
+}
+.process-line.reveal.is-visible > article:nth-child(4) {
+  transition-delay: 400ms;
+}
+
+/* motion/service-delays.css */
+
+/* Delays for service bento cards */
+.services-editorial.reveal .service-bento > article {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 800ms var(--ease-out),
+    transform 800ms var(--ease-out);
+  will-change: transform, opacity;
+}
+
+.services-editorial.reveal.is-visible .service-bento > article {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.services-editorial.reveal.is-visible .service-bento > article:nth-child(1) {
+  transition-delay: 100ms;
+}
+.services-editorial.reveal.is-visible .service-bento > article:nth-child(2) {
+  transition-delay: 200ms;
+}
+.services-editorial.reveal.is-visible .service-bento > article:nth-child(3) {
+  transition-delay: 300ms;
+}
+.services-editorial.reveal.is-visible .service-bento > article:nth-child(4) {
+  transition-delay: 400ms;
+}
+.services-editorial.reveal.is-visible .service-bento > article:nth-child(5) {
+  transition-delay: 500ms;
+}
+.services-editorial.reveal.is-visible .service-bento > article:nth-child(6) {
+  transition-delay: 600ms;
+}
+
+/* motion/focus.css */
+:focus-visible {
+  outline: 3px solid rgba(107, 66, 44, 0.5);
+  outline-offset: 3px;
+}

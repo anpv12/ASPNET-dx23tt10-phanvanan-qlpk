@@ -1,0 +1,165 @@
+/* stylelint-disable no-duplicate-selectors -- token groups extend the shared root contract */
+
+/* tokens/font-face.css */
+@font-face {
+  font-family: "Barrow Bold";
+  src: url("/assets/fonts/barrow2bold.ttf") format("truetype");
+  font-display: swap;
+}
+
+/* tokens/colors/raw-palette.css */
+:root {
+  /* Warm clinic palette with brown, cream, and restrained legacy aliases. */
+  --bg: #fcf8f2;
+  --bg-2: #f4eadf;
+  --card: #fff;
+  --cream: #fffaf2;
+  --beige: #e6d4bf;
+  --beige-2: #f4e9dc;
+  --line: #d8c3ad;
+  --ink: #4a3328;
+  --ink-soft: #6b422c;
+  --ink-mid: #8a5a32;
+
+  /* Legacy names remain warm so older components cannot reintroduce green. */
+  --green: #765742;
+  --green-strong: #5b3f2f;
+  --green-soft: #f4eadf;
+  --text: #352821;
+  --muted: #5e544b;
+  --muted-2: #5a4d43;
+  --cta: #6b422c;
+  --cta-dark: #4a3328;
+  --cta-soft: #f3e4d2;
+
+  /* Legacy aliases kept for component compatibility while the palette migrates. */
+  --brown: #4a3328;
+  --brown-2: #6b422c;
+  --brown-3: #8a5a32;
+  --tan: #a9784d;
+  --brand-gold: #b9895e;
+  --star: #f3b54a;
+  --shadow: 0 22px 52px rgba(74, 51, 40, 0.14);
+  --soft-shadow: 0 12px 30px rgba(74, 51, 40, 0.09);
+}
+
+/* tokens/colors/semantic-aliases.css */
+:root {
+  /* Semantic color aliases */
+  --color-bg-page: var(--bg);
+  --color-bg-soft: var(--color-bg-cream);
+  --color-bg-cream: #f7efe3;
+  --color-surface: #fff;
+  --color-surface-page: #fffdf8;
+  --color-surface-warm: #fffaf2;
+  --color-surface-cream: #fffaf3;
+  --color-text-main: var(--text);
+  --color-text-strong: #2c231e;
+  --color-text-muted: var(--muted);
+  --color-text-soft: #493d35;
+  --color-brand-primary: var(--brown);
+  --color-brand-secondary: var(--brown-2);
+  --color-text-accent: var(--brown-2);
+  --color-text-accent-strong: var(--brown);
+
+  /* Legacy green names now resolve to the warm brand scale. */
+  --color-accent-green: var(--brown-2);
+  --color-accent-green-strong: var(--brown);
+
+  /* Keep the legacy name compatible while the page surface stays warm cream. */
+  --color-surface-green: var(--color-bg-cream);
+  --color-line-soft: var(--line);
+  --color-green-fresh: var(--brown-2);
+  --color-green-text: var(--brown);
+}
+
+/* tokens/typography.css */
+:root {
+  /* Typography scale */
+  --text-2xs: 0.72rem;
+  --text-xs: 0.78rem;
+  --text-sm: 0.9rem;
+  --text-caption: 0.88rem;
+  --text-support: 0.96rem;
+  --text-meta: 0.96rem;
+  --text-ui-sm: 0.98rem;
+  --text-control: 1rem;
+  --text-body: 1rem;
+  --text-body-lg: 1.05rem;
+  --text-lead-sm: 1.08rem;
+  --text-lead: 1.14rem;
+  --text-lead-lg: 1.18rem;
+  --text-title-sm: 1.14rem;
+  --text-title: 1.22rem;
+  --text-title-lg: 1.28rem;
+  --text-display-sm: 1.42rem;
+  --text-display-md: 1.48rem;
+  --text-display-lg: 1.8rem;
+
+  /* Line-height scale */
+  --leading-none: 1;
+  --leading-display: 1.06;
+  --leading-tight: 1.08;
+  --leading-title: 1.15;
+  --leading-snug: 1.35;
+  --leading-copy: 1.55;
+  --leading-readable: 1.65;
+  --leading-loose: 1.72;
+}
+
+/* tokens/spacing-shape.css */
+:root {
+  /* Spacing scale: 4px grid */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-9: 36px;
+  --space-10: 40px;
+  --space-11: 44px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 64px;
+  --space-24: 96px;
+
+  /* Mobile-first layout rhythm */
+  --mobile-page-x: var(--space-5);
+  --mobile-section-y: var(--space-8);
+  --mobile-section-y-compact: var(--space-7);
+  --mobile-block-gap: var(--space-5);
+  --mobile-card-pad: var(--space-4);
+  --section-y: var(--space-9);
+  --section-y-compact: var(--space-8);
+  --surface-pad: var(--space-5);
+  --surface-radius: var(--radius-md);
+
+  /* Component primitives */
+  --radius-xl: 40px;
+  --radius-lg: 30px;
+  --radius-md: 24px;
+  --radius-sm: 18px;
+  --radius-pill: 999px;
+  --radius-circle: 50%;
+}
+
+/* tokens/font-motion.css */
+:root {
+  /* Font family roles */
+  --font-sans: "Inter", "Segoe UI", Arial, sans-serif;
+  --font-display: "Barlow", "Segoe UI", Arial, sans-serif;
+  --font-ui: var(--font-sans);
+  --font-brand: "Barrow Bold", "Barlow", "Segoe UI", Arial, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-serif-display: "Playfair Display", "Noto Serif", Georgia, "Times New Roman", serif;
+
+  /* Motion primitives */
+  --duration-fast: 160ms;
+  --duration-base: 180ms;
+  --duration-medium: 260ms;
+  --ease-standard: ease;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

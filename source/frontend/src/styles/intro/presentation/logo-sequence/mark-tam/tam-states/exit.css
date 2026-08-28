@@ -1,0 +1,6 @@
+.cinematic-intro.is-logo-lifted .cinematic-intro-tam-presence,
+.cinematic-intro.is-final-ready .cinematic-intro-tam-presence,
+.cinematic-intro.is-leaving .cinematic-intro-tam-presence {
+  animation: none;
+  opacity: 0;
+}

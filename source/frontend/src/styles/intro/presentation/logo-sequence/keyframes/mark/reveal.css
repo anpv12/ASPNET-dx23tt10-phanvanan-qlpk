@@ -1,0 +1,35 @@
+@keyframes introMarkRevealX {
+  0% {
+    transform: scaleX(0);
+  }
+
+  72% {
+    transform: scaleX(1.018);
+  }
+
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes introMarkRevealY {
+  0% {
+    transform: scaleY(0);
+  }
+
+  14% {
+    transform: scaleY(0.04);
+  }
+
+  42% {
+    transform: scaleY(0.32);
+  }
+
+  70% {
+    transform: scaleY(0.72);
+  }
+
+  100% {
+    transform: scaleY(1);
+  }
+}

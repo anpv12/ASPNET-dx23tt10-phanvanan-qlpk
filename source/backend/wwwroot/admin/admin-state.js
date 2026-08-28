@@ -1,0 +1,16 @@
+export const state = {
+  assets: [],
+  booking: null,
+  bookingAppointmentCode: null,
+  bookingMonth: null,
+  bookingSelectedDate: null,
+  content: null,
+  csrfToken: null,
+  dirty: false,
+  navOpen: false,
+  picker: null,
+  revision: 0,
+  selected: {},
+  user: null,
+  view: "dashboard",
+};

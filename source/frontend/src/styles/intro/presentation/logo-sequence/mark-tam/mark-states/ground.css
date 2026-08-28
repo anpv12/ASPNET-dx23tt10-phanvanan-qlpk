@@ -1,0 +1,11 @@
+.cinematic-intro.is-beat-1 .intro-mark-ground--left,
+.cinematic-intro.is-logo-lifted .intro-mark-ground--left,
+.cinematic-intro.is-beat-2 .intro-mark-ground--right,
+.cinematic-intro.is-logo-lifted .intro-mark-ground--right {
+  animation: introGroundSettle 980ms cubic-bezier(0.2, 0.86, 0.18, 1) 620ms both;
+}
+
+.cinematic-intro.is-beat-3 .intro-mark-ground {
+  opacity: 0.72;
+  stroke-dashoffset: 0;
+}

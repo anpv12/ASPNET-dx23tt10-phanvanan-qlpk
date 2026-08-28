@@ -1,0 +1,8 @@
+.cinematic-intro.is-identity-ready .cinematic-intro-identity {
+  opacity: 1;
+  transform: translate3d(-50%, 0, 0);
+}
+
+.cinematic-intro.is-logo-lifted .cinematic-intro-identity {
+  top: var(--intro-identity-lift-top, clamp(372px, 57vh, 494px));
+}

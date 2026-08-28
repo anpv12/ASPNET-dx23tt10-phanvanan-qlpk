@@ -1,0 +1,27 @@
+.cinematic-intro.is-beat-2 .intro-mark-piece--left,
+.cinematic-intro.is-beat-3 .intro-mark-piece--left,
+.cinematic-intro.is-logo-lifted .intro-mark-piece {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.cinematic-intro.is-logo-lifted .intro-mark-piece--right {
+  transform: translate3d(42px, 0, 0) scale(1);
+}
+
+.cinematic-intro.is-beat-2 .intro-mark-facet--left,
+.cinematic-intro.is-beat-3 .intro-mark-facet--left,
+.cinematic-intro.is-beat-3 .intro-mark-facet--right,
+.cinematic-intro.is-logo-lifted .intro-mark-facet {
+  opacity: 0;
+  transform: translate3d(0, 0, 0);
+}
+
+.cinematic-intro.is-beat-2 .intro-mark-reveal--left,
+.cinematic-intro.is-beat-3 .intro-mark-reveal--left,
+.cinematic-intro.is-beat-3 .intro-mark-reveal--right,
+.cinematic-intro.is-logo-lifted .intro-mark-reveal--left,
+.cinematic-intro.is-logo-lifted .intro-mark-reveal--center,
+.cinematic-intro.is-logo-lifted .intro-mark-reveal--right {
+  transform: scale(1);
+}

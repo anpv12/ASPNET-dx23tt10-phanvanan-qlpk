@@ -1,0 +1,13 @@
+@media (prefers-reduced-motion: reduce) {
+  .cinematic-intro,
+  .cinematic-intro *,
+  .cinematic-intro::before,
+  .cinematic-intro::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .cinematic-intro-logo-motes {
+    display: none;
+  }
+}

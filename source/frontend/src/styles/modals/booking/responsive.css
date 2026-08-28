@@ -1,0 +1,90 @@
+@media (min-width: 641px) {
+  .booking-form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .booking-label-full {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .booking-profile-preferences {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-profile-forget {
+    justify-self: start;
+  }
+
+  .booking-draft-notice {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .booking-overlay {
+    align-items: end;
+    padding: 0;
+  }
+
+  .booking-card {
+    width: 100%;
+    max-height: min(860px, calc(100dvh - var(--space-3)));
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+    padding: var(--space-4) var(--space-4) 0;
+  }
+
+  .booking-field-heading p {
+    display: none;
+  }
+
+  .booking-steps li {
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .booking-steps li strong {
+    max-width: 100%;
+    font-size: var(--text-2xs);
+  }
+
+  .booking-care-options,
+  .booking-check-grid,
+  .booking-check-grid--time,
+  .booking-risk-options {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-risk-options .booking-choice:last-child {
+    grid-column: auto;
+  }
+
+  .booking-time-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .booking-review div,
+  .booking-summary div {
+    display: grid;
+    gap: 2px;
+  }
+
+  .booking-review dd,
+  .booking-summary dd {
+    text-align: left;
+  }
+
+  .booking-actions:not(.booking-actions--with-back) .btn {
+    width: 100%;
+  }
+
+  .booking-actions--with-back .btn {
+    flex: 1 1 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .booking-steps li strong {
+    display: none;
+  }
+}

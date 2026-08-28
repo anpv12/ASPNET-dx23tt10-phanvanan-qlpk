@@ -1,0 +1,6 @@
+.cinematic-intro-mark {
+  z-index: 1;
+  fill: none;
+  stroke: none;
+  filter: drop-shadow(0 10px 16px rgba(66, 47, 32, 0.08));
+}

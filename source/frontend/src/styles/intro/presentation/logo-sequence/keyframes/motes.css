@@ -1,0 +1,22 @@
+@keyframes introLogoMoteDrift {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) rotate(-8deg) scale(0.52);
+  }
+
+  18% {
+    opacity: 0.9;
+    transform: translate3d(calc(var(--mote-drift-x) * 0.18), calc(var(--mote-drift-y) * 0.16), 0) rotate(7deg)
+      scale(0.92);
+  }
+
+  58% {
+    opacity: 0.68;
+    transform: translate3d(calc(var(--mote-drift-x) * 0.72), calc(var(--mote-drift-y) * 0.7), 0) rotate(-4deg) scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--mote-drift-x), var(--mote-drift-y), 0) rotate(10deg) scale(0.62);
+  }
+}
