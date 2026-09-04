@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Production & Build outputs
+dist/
+frontend/dist/
+bin/
+obj/
+backend/bin/
+backend/obj/
+
+# Media storage
+backend/wwwroot/media/
+
+# Environment & OS
+.DS_Store
+*.local
+tmp/

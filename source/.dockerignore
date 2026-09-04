@@ -1,0 +1,11 @@
+.git
+.github
+Claude outputs
+FE
+harness
+CMS.Tests
+CMS/bin
+CMS/obj
+**/node_modules
+**/test-results
+**/playwright-report
